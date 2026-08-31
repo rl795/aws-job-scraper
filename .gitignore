@@ -6,5 +6,6 @@ __pycache__/
 
 jobs/raw/
 jobs/filtered/
+jobs/*.log
 
 .DS_Store
